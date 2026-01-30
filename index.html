@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMMORTAL MC S2</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Orbitron', sans-serif;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background:#0b0f1a;
+  color:white;
+}
+
+/* HEADER */
+header{
+  position: fixed;
+  top:0;
+  width:100%;
+  background:linear-gradient(90deg,#00c6ff,#0072ff);
+  padding:20px;
+  text-align:center;
+  z-index:100;
+  box-shadow:0 0 10px rgba(0,198,255,0.3);
+}
+
+header h1{
+  font-size:32px;
+  text-shadow:0 0 15px #00c6ff;
+}
+
+nav a{
+  margin:0 15px;
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ffda79;
+  text-shadow:0 0 10px #ffda79;
+}
+
+/* FULLSCREEN SECTIONS */
+section{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  padding:60px 20px;
+  scroll-snap-align:start;
+  animation:fadeUp 1s ease;
+}
+
+.card{
+  background:#111827;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 0 25px rgba(0,198,255,0.25);
+  margin-bottom:40px;
+  transition:0.4s;
+  text-align:center;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 0 40px rgba(0,198,255,0.6);
+}
+
+h2{
+  color:#58a6ff;
+  margin-bottom:15px;
+  text-shadow:0 0 5px #00c6ff;
+}
+
+/* BUTTON */
+.button{
+  display:inline-block;
+  background:#7289da;
+  color:white;
+  padding:12px 25px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:16px;
+  box-shadow:0 0 15px #7289da;
+  transition:0.3s;
+  margin-top:15px;
+}
+
+.button:hover{
+  background:#99a9ff;
+  box-shadow:0 0 30px #7289da;
+  transform:translateY(-5px);
+  animation:glow 1.5s infinite;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#010409;
+  font-size:14px;
+  color:#8b949e;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp{
+  0%{opacity:0; transform:translateY(40px);}
+  100%{opacity:1; transform:translateY(0);}
+}
+
+@keyframes glow{
+  0%{box-shadow:0 0 15px #7289da;}
+  50%{box-shadow:0 0 30px #7289da;}
+  100%{box-shadow:0 0 15px #7289da;}
+}
+
+/* FULLPAGE SCROLL SNAP */
+body{
+  scroll-snap-type: y mandatory;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1>IMMORTAL MC S2</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#whyus">Why Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home">
+  <div class="card">
+    <h2>Welcome to IMMORTAL MC S2</h2>
+    <p>Join our Discord to get the server IP!</p>
+    <a href="https://discord.gg/q6saZJ3Js4" target="_blank" class="button">Join Discord</a>
+  </div>
+</section>
+
+<!-- WHY US SECTION -->
+<section id="whyus">
+  <div class="card">
+    <h2>Why Choose IMMORTAL MC S2?</h2>
+    <ul style="list-style:none; padding:0; text-align:left;">
+      <li>✅ Lifesteal Survival</li>
+      <li>✅ Bedwars</li>
+      <li>✅ Skyblock</li>
+      <li>✅ One Block</li>
+      <li>✅ 24/7 Server Uptime</li>
+      <li>✅ Many More Features!</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p>Email: <strong>immortalmc.ltd@gmail.com</strong></p>
+    <p>Join our Discord for server IP:</p>
+    <a href="https://discord.gg/q6saZJ3Js4" target="_blank" class="button">Join Discord</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 IMMORTAL MC S2 | All Rights Reserved
+</footer>
+
+</body>
+</html>
